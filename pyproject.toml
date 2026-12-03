@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youjianai-geo-audit"
+version = "0.1.0"
+description = "A small, dependency-free GEO readiness checker for public web pages."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "侯孝闯（禺）" }]
+keywords = ["geo", "generative-engine-optimization", "ai-search", "seo", "llms-txt"]
+
+[project.scripts]
+geo-audit = "geo_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["geo_audit*"]
